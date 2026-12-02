@@ -1,0 +1,45 @@
+:root{color-scheme:light dark;--sfondo:#f6f6f3;--carta:#fff;--testo:#1c1c1a;--lieve:#6b6b66;
+--linea:#dcdcd5;--accento:#1d6b4f;--avviso:#b3261e}
+@media(prefers-color-scheme:dark){:root{--sfondo:#161614;--carta:#222220;--testo:#ecece6;
+--lieve:#a2a29a;--linea:#383835;--accento:#5cc29a;--avviso:#f2a29b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sfondo);color:var(--testo);font:16px/1.45 system-ui,sans-serif}
+main{max-width:640px;margin:0 auto;padding:12px 14px 90px}
+h1{font-size:1.25rem;margin:.6rem 0}
+h2{font-size:1.05rem;margin:1.2rem 0 .4rem}
+.carta{background:var(--carta);border:1px solid var(--linea);border-radius:12px;padding:10px 14px;margin:8px 0}
+.riga{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-top:1px solid var(--linea)}
+.riga:first-child{border-top:0}
+.riga form{margin:6px 0 0}
+.lieve{color:var(--lieve);font-size:.9rem}
+.nota{color:var(--avviso);font-size:.92rem}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--carta);border-top:1px solid var(--linea)}
+nav a{flex:1;text-align:center;padding:14px 4px;text-decoration:none;color:var(--lieve);font-size:.9rem}
+nav a.attivo{color:var(--accento);font-weight:600}
+input,select,button{font:inherit;padding:10px;border-radius:8px;border:1px solid var(--linea);
+background:var(--carta);color:var(--testo);width:100%;margin:4px 0}
+button{background:var(--accento);color:#fff;border:0;font-weight:600;cursor:pointer}
+button.chiaro{background:none;color:var(--accento);border:1px solid var(--accento)}
+button.link{background:none;color:var(--accento);border:0;width:auto;padding:4px 0;font-weight:400;text-decoration:underline}
+button.piccolo{width:auto;padding:6px 12px}
+button:disabled{opacity:.6}
+.dati{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dati a,.riga a{color:var(--accento)}
+.errore{color:var(--avviso);font-weight:600}
+.ok{color:var(--accento);font-weight:600}
+label{display:block;margin-top:8px}
+summary{cursor:pointer;padding:6px 0}
+.pianta{background:var(--carta);border:1px solid var(--linea);border-radius:12px;padding:6px;margin:8px 0}
+.pianta svg{display:block;width:100%;height:auto}
+.sala{fill:var(--sfondo);stroke:var(--lieve);stroke-width:14}
+.griglia{stroke:var(--linea);stroke-width:4;stroke-dasharray:20 20}
+.quota{fill:var(--lieve);font-size:55px}
+.tratto{stroke:var(--lieve)}
+.ostacolo{fill:url(#tratteggio);stroke:var(--lieve);stroke-width:6}
+.libero{fill:none;stroke:var(--lieve);stroke-width:8;stroke-dasharray:24 16}
+.unione{stroke:#fff;stroke-opacity:.55;stroke-width:6}
+.cella{fill:none;stroke:#fff;stroke-opacity:.55;stroke-width:6}
+.etichetta{font-weight:700}
+.pallino{display:inline-block;min-width:1.6em;height:1.6em;line-height:1.6em;text-align:center;
+border-radius:50%;color:#fff;font-weight:700;font-size:.85rem}
+.libero-p{background:none;border:2px dashed var(--lieve);color:var(--lieve);line-height:1.3em}

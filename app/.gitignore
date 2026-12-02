@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+*.pyc
+server/whatsapp.json
+server/password.json
+server/restaurants.db
+server/richieste.log
+server/customer/richieste.log

@@ -1,0 +1,8 @@
+{
+  "name": "Area proprietario",
+  "short_name": "Ristorante",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1d6b4f",
+  "theme_color": "#1d6b4f"
+}

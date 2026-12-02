@@ -1,0 +1,40 @@
+{
+  "capienza_per_turno": 40,
+  "turni": {
+    "pranzo": [
+      "12:30",
+      "14:00"
+    ],
+    "cena": [
+      "19:30",
+      "22:00"
+    ]
+  },
+  "giorni_chiusura": [
+    "lunedì"
+  ],
+  "date_chiusura": [],
+  "fine_servizio": {
+    "pranzo": "15:00",
+    "cena": "23:00"
+  },
+  "info": {
+    "indirizzo": "Via di Esempio 1, Corato.",
+    "parcheggio": "Parcheggio pubblico a 100 metri.",
+    "bambini": "Sono disponibili seggioloni.",
+    "cani": "Non si accettano cani"
+  },
+  "sala": {
+    "tavoli_totali": 40,
+    "posti_per_tavolo": 4,
+    "posti_persi_unione": 2,
+    "tavolo_lunghezza_m": 1,
+    "tavolo_larghezza_m": 1,
+    "larghezza_m": 15,
+    "profondita_m": 15,
+    "spazio_m": 0.7,
+    "tavoli_extra": 15,
+    "ostacoli": [],
+    "configurata": true
+  }
+}
